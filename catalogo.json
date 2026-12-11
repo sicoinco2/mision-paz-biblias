@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "acv",
+    "nombre": "ACV",
+    "abreviatura": "ACV",
+    "idioma": "English / Otros",
+    "archivo": "acv.json.gz",
+    "peso_mb": 1.21,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/acv.json.gz"
+  },
+  {
+    "id": "akjv",
+    "nombre": "AKJV",
+    "abreviatura": "AKJV",
+    "idioma": "English / Otros",
+    "archivo": "akjv.json.gz",
+    "peso_mb": 1.22,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/akjv.json.gz"
+  },
+  {
+    "id": "alb",
+    "nombre": "Alb",
+    "abreviatura": "ALB",
+    "idioma": "English / Otros",
+    "archivo": "alb.json.gz",
+    "peso_mb": 1.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/alb.json.gz"
+  },
+  {
+    "id": "anderson",
+    "nombre": "Anderson",
+    "abreviatura": "ANDERS",
+    "idioma": "English / Otros",
+    "archivo": "anderson.json.gz",
+    "peso_mb": 0.31,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/anderson.json.gz"
+  },
+  {
+    "id": "armeastern",
+    "nombre": "ArmEastern",
+    "abreviatura": "ARMEAS",
+    "idioma": "English / Otros",
+    "archivo": "armeastern.json.gz",
+    "peso_mb": 0.3,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/armeastern.json.gz"
+  },
+  {
+    "id": "asv",
+    "nombre": "ASV",
+    "abreviatura": "ASV",
+    "idioma": "English / Otros",
+    "archivo": "asv.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/asv.json.gz"
+  },
+  {
+    "id": "bbe",
+    "nombre": "BBE",
+    "abreviatura": "BBE",
+    "idioma": "English / Otros",
+    "archivo": "bbe.json.gz",
+    "peso_mb": 1.19,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/bbe.json.gz"
+  },
+  {
+    "id": "beamrk",
+    "nombre": "BeaMRK",
+    "abreviatura": "BEAMRK",
+    "idioma": "English / Otros",
+    "archivo": "beamrk.json.gz",
+    "peso_mb": 0.04,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/beamrk.json.gz"
+  },
+  {
+    "id": "bsb",
+    "nombre": "BSB",
+    "abreviatura": "BSB",
+    "idioma": "English / Otros",
+    "archivo": "bsb.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/bsb.json.gz"
+  },
+  {
+    "id": "burjudson",
+    "nombre": "BurJudson",
+    "abreviatura": "BURJUD",
+    "idioma": "English / Otros",
+    "archivo": "burjudson.json.gz",
+    "peso_mb": 1.63,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/burjudson.json.gz"
+  },
+  {
+    "id": "byz",
+    "nombre": "Byz",
+    "abreviatura": "BYZ",
+    "idioma": "Griego (Original)",
+    "archivo": "byz.json.gz",
+    "peso_mb": 0.34,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/byz.json.gz"
+  },
+  {
+    "id": "cebpinadayag",
+    "nombre": "CebPinadayag",
+    "abreviatura": "CEBPIN",
+    "idioma": "English / Otros",
+    "archivo": "cebpinadayag.json.gz",
+    "peso_mb": 1.36,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/cebpinadayag.json.gz"
+  },
+  {
+    "id": "che1860",
+    "nombre": "Che1860",
+    "abreviatura": "CHE186",
+    "idioma": "English / Otros",
+    "archivo": "che1860.json.gz",
+    "peso_mb": 0.36,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/che1860.json.gz"
+  },
+  {
+    "id": "chisb",
+    "nombre": "ChiSB",
+    "abreviatura": "CHISB",
+    "idioma": "Chino",
+    "archivo": "chisb.json.gz",
+    "peso_mb": 1.47,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/chisb.json.gz"
+  },
+  {
+    "id": "chiun",
+    "nombre": "ChiUn",
+    "abreviatura": "CHIUN",
+    "idioma": "Chino",
+    "archivo": "chiun.json.gz",
+    "peso_mb": 1.27,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/chiun.json.gz"
+  },
+  {
+    "id": "chiunl",
+    "nombre": "ChiUnL",
+    "abreviatura": "CHIUNL",
+    "idioma": "Chino",
+    "archivo": "chiunl.json.gz",
+    "peso_mb": 0.94,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/chiunl.json.gz"
+  },
+  {
+    "id": "copsahbible2",
+    "nombre": "CopSahBible2",
+    "abreviatura": "COPSAH",
+    "idioma": "English / Otros",
+    "archivo": "copsahbible2.json.gz",
+    "peso_mb": 0.98,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/copsahbible2.json.gz"
+  },
+  {
+    "id": "cpdv",
+    "nombre": "CPDV",
+    "abreviatura": "CPDV",
+    "idioma": "English / Otros",
+    "archivo": "cpdv.json.gz",
+    "peso_mb": 1.47,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/cpdv.json.gz"
+  },
+  {
+    "id": "crosaric",
+    "nombre": "CroSaric",
+    "abreviatura": "CROSAR",
+    "idioma": "English / Otros",
+    "archivo": "crosaric.json.gz",
+    "peso_mb": 1.42,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/crosaric.json.gz"
+  },
+  {
+    "id": "cslelizabeth",
+    "nombre": "CSlElizabeth",
+    "abreviatura": "CSLELI",
+    "idioma": "English / Otros",
+    "archivo": "cslelizabeth.json.gz",
+    "peso_mb": 1.51,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/cslelizabeth.json.gz"
+  },
+  {
+    "id": "czebkr",
+    "nombre": "CzeBKR",
+    "abreviatura": "CZEBKR",
+    "idioma": "English / Otros",
+    "archivo": "czebkr.json.gz",
+    "peso_mb": 1.34,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/czebkr.json.gz"
+  },
+  {
+    "id": "czecsp",
+    "nombre": "CzeCSP",
+    "abreviatura": "CZECSP",
+    "idioma": "English / Otros",
+    "archivo": "czecsp.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/czecsp.json.gz"
+  },
+  {
+    "id": "daot1871nt1907",
+    "nombre": "DaOT1871NT1907",
+    "abreviatura": "DAOT18",
+    "idioma": "English / Otros",
+    "archivo": "daot1871nt1907.json.gz",
+    "peso_mb": 1.24,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/daot1871nt1907.json.gz"
+  },
+  {
+    "id": "darby",
+    "nombre": "Darby",
+    "abreviatura": "DARBY",
+    "idioma": "English / Otros",
+    "archivo": "darby.json.gz",
+    "peso_mb": 1.24,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/darby.json.gz"
+  },
+  {
+    "id": "drc",
+    "nombre": "DRC",
+    "abreviatura": "DRC",
+    "idioma": "English / Otros",
+    "archivo": "drc.json.gz",
+    "peso_mb": 1.39,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/drc.json.gz"
+  },
+  {
+    "id": "dutsvv",
+    "nombre": "DutSVV",
+    "abreviatura": "DUTSVV",
+    "idioma": "English / Otros",
+    "archivo": "dutsvv.json.gz",
+    "peso_mb": 1.26,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/dutsvv.json.gz"
+  },
+  {
+    "id": "dutsvva",
+    "nombre": "DutSVVA",
+    "abreviatura": "DUTSVV",
+    "idioma": "English / Otros",
+    "archivo": "dutsvva.json.gz",
+    "peso_mb": 1.52,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/dutsvva.json.gz"
+  },
+  {
+    "id": "esperanto",
+    "nombre": "Esperanto",
+    "abreviatura": "ESPERA",
+    "idioma": "English / Otros",
+    "archivo": "esperanto.json.gz",
+    "peso_mb": 1.19,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/esperanto.json.gz"
+  },
+  {
+    "id": "est",
+    "nombre": "Est",
+    "abreviatura": "EST",
+    "idioma": "English / Otros",
+    "archivo": "est.json.gz",
+    "peso_mb": 0.38,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/est.json.gz"
+  },
+  {
+    "id": "finbiblia",
+    "nombre": "FinBiblia",
+    "abreviatura": "FINBIB",
+    "idioma": "English / Otros",
+    "archivo": "finbiblia.json.gz",
+    "peso_mb": 1.43,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/finbiblia.json.gz"
+  },
+  {
+    "id": "finpr",
+    "nombre": "FinPR",
+    "abreviatura": "FINPR",
+    "idioma": "English / Otros",
+    "archivo": "finpr.json.gz",
+    "peso_mb": 1.48,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/finpr.json.gz"
+  },
+  {
+    "id": "finstlk2017",
+    "nombre": "FinSTLK2017",
+    "abreviatura": "FINSTL",
+    "idioma": "English / Otros",
+    "archivo": "finstlk2017.json.gz",
+    "peso_mb": 1.31,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/finstlk2017.json.gz"
+  },
+  {
+    "id": "frebbb",
+    "nombre": "FreBBB",
+    "abreviatura": "FREBBB",
+    "idioma": "Français",
+    "archivo": "frebbb.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frebbb.json.gz"
+  },
+  {
+    "id": "frebdm1744",
+    "nombre": "FreBDM1744",
+    "abreviatura": "FREBDM",
+    "idioma": "Français",
+    "archivo": "frebdm1744.json.gz",
+    "peso_mb": 1.38,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frebdm1744.json.gz"
+  },
+  {
+    "id": "frecrampon",
+    "nombre": "FreCrampon",
+    "abreviatura": "FRECRA",
+    "idioma": "Français",
+    "archivo": "frecrampon.json.gz",
+    "peso_mb": 1.52,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frecrampon.json.gz"
+  },
+  {
+    "id": "fregeneve1669",
+    "nombre": "FreGeneve1669",
+    "abreviatura": "FREGEN",
+    "idioma": "Français",
+    "archivo": "fregeneve1669.json.gz",
+    "peso_mb": 0.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/fregeneve1669.json.gz"
+  },
+  {
+    "id": "frejnd",
+    "nombre": "FreJND",
+    "abreviatura": "FREJND",
+    "idioma": "Français",
+    "archivo": "frejnd.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frejnd.json.gz"
+  },
+  {
+    "id": "frelxx",
+    "nombre": "FreLXX",
+    "abreviatura": "FRELXX",
+    "idioma": "Français",
+    "archivo": "frelxx.json.gz",
+    "peso_mb": 1.31,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frelxx.json.gz"
+  },
+  {
+    "id": "frelxxgiguet",
+    "nombre": "FreLXXGiguet",
+    "abreviatura": "FRELXX",
+    "idioma": "Français",
+    "archivo": "frelxxgiguet.json.gz",
+    "peso_mb": 1.36,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frelxxgiguet.json.gz"
+  },
+  {
+    "id": "freoltramare1874",
+    "nombre": "FreOltramare1874",
+    "abreviatura": "FREOLT",
+    "idioma": "Français",
+    "archivo": "freoltramare1874.json.gz",
+    "peso_mb": 0.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/freoltramare1874.json.gz"
+  },
+  {
+    "id": "frepgr",
+    "nombre": "FrePGR",
+    "abreviatura": "FREPGR",
+    "idioma": "Français",
+    "archivo": "frepgr.json.gz",
+    "peso_mb": 1.38,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frepgr.json.gz"
+  },
+  {
+    "id": "frestapfer1889",
+    "nombre": "FreStapfer1889",
+    "abreviatura": "FRESTA",
+    "idioma": "Français",
+    "archivo": "frestapfer1889.json.gz",
+    "peso_mb": 0.36,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frestapfer1889.json.gz"
+  },
+  {
+    "id": "fresynodale1921",
+    "nombre": "FreSynodale1921",
+    "abreviatura": "FRESYN",
+    "idioma": "Français",
+    "archivo": "fresynodale1921.json.gz",
+    "peso_mb": 0.43,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/fresynodale1921.json.gz"
+  },
+  {
+    "id": "geneva1599",
+    "nombre": "Geneva1599",
+    "abreviatura": "GENEVA",
+    "idioma": "English / Otros",
+    "archivo": "geneva1599.json.gz",
+    "peso_mb": 1.26,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/geneva1599.json.gz"
+  },
+  {
+    "id": "geralbrecht",
+    "nombre": "GerAlbrecht",
+    "abreviatura": "GERALB",
+    "idioma": "Deutsch",
+    "archivo": "geralbrecht.json.gz",
+    "peso_mb": 0.47,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/geralbrecht.json.gz"
+  },
+  {
+    "id": "gerbolut",
+    "nombre": "GerBoLut",
+    "abreviatura": "GERBOL",
+    "idioma": "Deutsch",
+    "archivo": "gerbolut.json.gz",
+    "peso_mb": 1.3,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerbolut.json.gz"
+  },
+  {
+    "id": "gerelb1871",
+    "nombre": "GerElb1871",
+    "abreviatura": "GERELB",
+    "idioma": "Deutsch",
+    "archivo": "gerelb1871.json.gz",
+    "peso_mb": 1.34,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerelb1871.json.gz"
+  },
+  {
+    "id": "gerelb1905",
+    "nombre": "GerElb1905",
+    "abreviatura": "GERELB",
+    "idioma": "Deutsch",
+    "archivo": "gerelb1905.json.gz",
+    "peso_mb": 1.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerelb1905.json.gz"
+  },
+  {
+    "id": "gergruenewald",
+    "nombre": "GerGruenewald",
+    "abreviatura": "GERGRU",
+    "idioma": "Deutsch",
+    "archivo": "gergruenewald.json.gz",
+    "peso_mb": 1.4,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gergruenewald.json.gz"
+  },
+  {
+    "id": "gerleona28",
+    "nombre": "GerLeoNA28",
+    "abreviatura": "GERLEO",
+    "idioma": "Deutsch",
+    "archivo": "gerleona28.json.gz",
+    "peso_mb": 0.36,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerleona28.json.gz"
+  },
+  {
+    "id": "germenge",
+    "nombre": "GerMenge",
+    "abreviatura": "GERMEN",
+    "idioma": "Deutsch",
+    "archivo": "germenge.json.gz",
+    "peso_mb": 1.75,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/germenge.json.gz"
+  },
+  {
+    "id": "geroffbist",
+    "nombre": "GerOffBiSt",
+    "abreviatura": "GEROFF",
+    "idioma": "Deutsch",
+    "archivo": "geroffbist.json.gz",
+    "peso_mb": 0.46,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/geroffbist.json.gz"
+  },
+  {
+    "id": "gersch",
+    "nombre": "GerSch",
+    "abreviatura": "GERSCH",
+    "idioma": "Deutsch",
+    "archivo": "gersch.json.gz",
+    "peso_mb": 1.37,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gersch.json.gz"
+  },
+  {
+    "id": "gertafel",
+    "nombre": "GerTafel",
+    "abreviatura": "GERTAF",
+    "idioma": "Deutsch",
+    "archivo": "gertafel.json.gz",
+    "peso_mb": 1.14,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gertafel.json.gz"
+  },
+  {
+    "id": "gertextbibel",
+    "nombre": "GerTextbibel",
+    "abreviatura": "GERTEX",
+    "idioma": "Deutsch",
+    "archivo": "gertextbibel.json.gz",
+    "peso_mb": 1.42,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gertextbibel.json.gz"
+  },
+  {
+    "id": "gerzurcher",
+    "nombre": "GerZurcher",
+    "abreviatura": "GERZUR",
+    "idioma": "Deutsch",
+    "archivo": "gerzurcher.json.gz",
+    "peso_mb": 1.5,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerzurcher.json.gz"
+  },
+  {
+    "id": "grevamvas",
+    "nombre": "GreVamvas",
+    "abreviatura": "GREVAM",
+    "idioma": "Griego (Original)",
+    "archivo": "grevamvas.json.gz",
+    "peso_mb": 1.61,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/grevamvas.json.gz"
+  },
+  {
+    "id": "haitian",
+    "nombre": "Haitian",
+    "abreviatura": "HAITIA",
+    "idioma": "English / Otros",
+    "archivo": "haitian.json.gz",
+    "peso_mb": 1.28,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/haitian.json.gz"
+  },
+  {
+    "id": "haweis",
+    "nombre": "Haweis",
+    "abreviatura": "HAWEIS",
+    "idioma": "English / Otros",
+    "archivo": "haweis.json.gz",
+    "peso_mb": 0.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/haweis.json.gz"
+  },
+  {
+    "id": "hebmodern",
+    "nombre": "HebModern",
+    "abreviatura": "HEBMOD",
+    "idioma": "Hebreo (Original)",
+    "archivo": "hebmodern.json.gz",
+    "peso_mb": 0.95,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/hebmodern.json.gz"
+  },
+  {
+    "id": "hunkar",
+    "nombre": "HunKar",
+    "abreviatura": "HUNKAR",
+    "idioma": "English / Otros",
+    "archivo": "hunkar.json.gz",
+    "peso_mb": 1.38,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/hunkar.json.gz"
+  },
+  {
+    "id": "japbungo",
+    "nombre": "JapBungo",
+    "abreviatura": "JAPBUN",
+    "idioma": "Japonés",
+    "archivo": "japbungo.json.gz",
+    "peso_mb": 1.29,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/japbungo.json.gz"
+  },
+  {
+    "id": "japdenmo",
+    "nombre": "JapDenmo",
+    "abreviatura": "JAPDEN",
+    "idioma": "Japonés",
+    "archivo": "japdenmo.json.gz",
+    "peso_mb": 0.25,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/japdenmo.json.gz"
+  },
+  {
+    "id": "japkougo",
+    "nombre": "JapKougo",
+    "abreviatura": "JAPKOU",
+    "idioma": "Japonés",
+    "archivo": "japkougo.json.gz",
+    "peso_mb": 1.32,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/japkougo.json.gz"
+  },
+  {
+    "id": "jps",
+    "nombre": "JPS",
+    "abreviatura": "JPS",
+    "idioma": "English / Otros",
+    "archivo": "jps.json.gz",
+    "peso_mb": 0.93,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/jps.json.gz"
+  },
+  {
+    "id": "jubilee2000",
+    "nombre": "Jubilee2000",
+    "abreviatura": "JUBILE",
+    "idioma": "English / Otros",
+    "archivo": "jubilee2000.json.gz",
+    "peso_mb": 1.26,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/jubilee2000.json.gz"
+  },
+  {
+    "id": "kjv",
+    "nombre": "KJV",
+    "abreviatura": "KJV",
+    "idioma": "English / Otros",
+    "archivo": "kjv.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/kjv.json.gz"
+  },
+  {
+    "id": "kjva",
+    "nombre": "KJVA",
+    "abreviatura": "KJVA",
+    "idioma": "English / Otros",
+    "archivo": "kjva.json.gz",
+    "peso_mb": 1.42,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/kjva.json.gz"
+  },
+  {
+    "id": "kjvpce",
+    "nombre": "KJVPCE",
+    "abreviatura": "KJVPCE",
+    "idioma": "English / Otros",
+    "archivo": "kjvpce.json.gz",
+    "peso_mb": 1.24,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/kjvpce.json.gz"
+  },
+  {
+    "id": "klv",
+    "nombre": "KLV",
+    "abreviatura": "KLV",
+    "idioma": "English / Otros",
+    "archivo": "klv.json.gz",
+    "peso_mb": 1.24,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/klv.json.gz"
+  },
+  {
+    "id": "korhkjv",
+    "nombre": "KorHKJV",
+    "abreviatura": "KORHKJ",
+    "idioma": "Coreano",
+    "archivo": "korhkjv.json.gz",
+    "peso_mb": 1.38,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/korhkjv.json.gz"
+  },
+  {
+    "id": "korrv",
+    "nombre": "KorRV",
+    "abreviatura": "KORRV",
+    "idioma": "Coreano",
+    "archivo": "korrv.json.gz",
+    "peso_mb": 1.25,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/korrv.json.gz"
+  },
+  {
+    "id": "leb",
+    "nombre": "LEB",
+    "abreviatura": "LEB",
+    "idioma": "English / Otros",
+    "archivo": "leb.json.gz",
+    "peso_mb": 1.27,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/leb.json.gz"
+  },
+  {
+    "id": "litv",
+    "nombre": "LITV",
+    "abreviatura": "LITV",
+    "idioma": "English / Otros",
+    "archivo": "litv.json.gz",
+    "peso_mb": 1.21,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/litv.json.gz"
+  },
+  {
+    "id": "lvgluck8",
+    "nombre": "LvGluck8",
+    "abreviatura": "LVGLUC",
+    "idioma": "English / Otros",
+    "archivo": "lvgluck8.json.gz",
+    "peso_mb": 1.27,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/lvgluck8.json.gz"
+  },
+  {
+    "id": "mal1910",
+    "nombre": "Mal1910",
+    "abreviatura": "MAL191",
+    "idioma": "English / Otros",
+    "archivo": "mal1910.json.gz",
+    "peso_mb": 1.58,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mal1910.json.gz"
+  },
+  {
+    "id": "manxgaelic",
+    "nombre": "ManxGaelic",
+    "abreviatura": "MANXGA",
+    "idioma": "English / Otros",
+    "archivo": "manxgaelic.json.gz",
+    "peso_mb": 0.14,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/manxgaelic.json.gz"
+  },
+  {
+    "id": "maori",
+    "nombre": "Maori",
+    "abreviatura": "MAORI",
+    "idioma": "English / Otros",
+    "archivo": "maori.json.gz",
+    "peso_mb": 1.2,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/maori.json.gz"
+  },
+  {
+    "id": "mapm",
+    "nombre": "MapM",
+    "abreviatura": "MAPM",
+    "idioma": "Hebreo (Original)",
+    "archivo": "mapm.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mapm.json.gz"
+  },
+  {
+    "id": "mg1865",
+    "nombre": "Mg1865",
+    "abreviatura": "MG1865",
+    "idioma": "English / Otros",
+    "archivo": "mg1865.json.gz",
+    "peso_mb": 1.21,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mg1865.json.gz"
+  },
+  {
+    "id": "mkjv",
+    "nombre": "MKJV",
+    "abreviatura": "MKJV",
+    "idioma": "English / Otros",
+    "archivo": "mkjv.json.gz",
+    "peso_mb": 1.2,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mkjv.json.gz"
+  },
+  {
+    "id": "nheb",
+    "nombre": "NHEB",
+    "abreviatura": "NHEB",
+    "idioma": "English / Otros",
+    "archivo": "nheb.json.gz",
+    "peso_mb": 1.22,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nheb.json.gz"
+  },
+  {
+    "id": "nhebje",
+    "nombre": "NHEBJE",
+    "abreviatura": "NHEBJE",
+    "idioma": "English / Otros",
+    "archivo": "nhebje.json.gz",
+    "peso_mb": 1.22,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nhebje.json.gz"
+  },
+  {
+    "id": "nhebme",
+    "nombre": "NHEBME",
+    "abreviatura": "NHEBME",
+    "idioma": "English / Otros",
+    "archivo": "nhebme.json.gz",
+    "peso_mb": 1.22,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nhebme.json.gz"
+  },
+  {
+    "id": "nlcanisius1939",
+    "nombre": "NlCanisius1939",
+    "abreviatura": "NLCANI",
+    "idioma": "English / Otros",
+    "archivo": "nlcanisius1939.json.gz",
+    "peso_mb": 1.5,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nlcanisius1939.json.gz"
+  },
+  {
+    "id": "norsk",
+    "nombre": "Norsk",
+    "abreviatura": "NORSK",
+    "idioma": "English / Otros",
+    "archivo": "norsk.json.gz",
+    "peso_mb": 1.21,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/norsk.json.gz"
+  },
+  {
+    "id": "norsmb",
+    "nombre": "NorSMB",
+    "abreviatura": "NORSMB",
+    "idioma": "English / Otros",
+    "archivo": "norsmb.json.gz",
+    "peso_mb": 1.27,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/norsmb.json.gz"
+  },
+  {
+    "id": "noyes",
+    "nombre": "Noyes",
+    "abreviatura": "NOYES",
+    "idioma": "English / Otros",
+    "archivo": "noyes.json.gz",
+    "peso_mb": 0.71,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/noyes.json.gz"
+  },
+  {
+    "id": "oeb",
+    "nombre": "OEB",
+    "abreviatura": "OEB",
+    "idioma": "English / Otros",
+    "archivo": "oeb.json.gz",
+    "peso_mb": 0.42,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/oeb.json.gz"
+  },
+  {
+    "id": "oebcth",
+    "nombre": "OEBcth",
+    "abreviatura": "OEBCTH",
+    "idioma": "English / Otros",
+    "archivo": "oebcth.json.gz",
+    "peso_mb": 0.42,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/oebcth.json.gz"
+  },
+  {
+    "id": "peshitta",
+    "nombre": "Peshitta",
+    "abreviatura": "PESHIT",
+    "idioma": "Arameo / Siríaco",
+    "archivo": "peshitta.json.gz",
+    "peso_mb": 0.26,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/peshitta.json.gz"
+  },
+  {
+    "id": "pohnold",
+    "nombre": "PohnOld",
+    "abreviatura": "POHNOL",
+    "idioma": "English / Otros",
+    "archivo": "pohnold.json.gz",
+    "peso_mb": 0.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/pohnold.json.gz"
+  },
+  {
+    "id": "polgdanska",
+    "nombre": "PolGdanska",
+    "abreviatura": "POLGDA",
+    "idioma": "English / Otros",
+    "archivo": "polgdanska.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/polgdanska.json.gz"
+  },
+  {
+    "id": "polugdanska",
+    "nombre": "PolUGdanska",
+    "abreviatura": "POLUGD",
+    "idioma": "English / Otros",
+    "archivo": "polugdanska.json.gz",
+    "peso_mb": 1.31,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/polugdanska.json.gz"
+  },
+  {
+    "id": "porblivre",
+    "nombre": "PorBLivre",
+    "abreviatura": "PORBLI",
+    "idioma": "Português",
+    "archivo": "porblivre.json.gz",
+    "peso_mb": 1.24,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/porblivre.json.gz"
+  },
+  {
+    "id": "porblivretr",
+    "nombre": "PorBLivreTR",
+    "abreviatura": "PORBLI",
+    "idioma": "Português",
+    "archivo": "porblivretr.json.gz",
+    "peso_mb": 1.24,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/porblivretr.json.gz"
+  },
+  {
+    "id": "pornva",
+    "nombre": "PorNVA",
+    "abreviatura": "PORNVA",
+    "idioma": "Português",
+    "archivo": "pornva.json.gz",
+    "peso_mb": 1.34,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/pornva.json.gz"
+  },
+  {
+    "id": "rlt",
+    "nombre": "RLT",
+    "abreviatura": "RLT",
+    "idioma": "English / Otros",
+    "archivo": "rlt.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rlt.json.gz"
+  },
+  {
+    "id": "rnkjv",
+    "nombre": "RNKJV",
+    "abreviatura": "RNKJV",
+    "idioma": "English / Otros",
+    "archivo": "rnkjv.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rnkjv.json.gz"
+  },
+  {
+    "id": "rotherham",
+    "nombre": "Rotherham",
+    "abreviatura": "ROTHER",
+    "idioma": "English / Otros",
+    "archivo": "rotherham.json.gz",
+    "peso_mb": 1.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rotherham.json.gz"
+  },
+  {
+    "id": "rusmakarij",
+    "nombre": "RusMakarij",
+    "abreviatura": "RUSMAK",
+    "idioma": "Ruso",
+    "archivo": "rusmakarij.json.gz",
+    "peso_mb": 0.27,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rusmakarij.json.gz"
+  },
+  {
+    "id": "russynodal",
+    "nombre": "RusSynodal",
+    "abreviatura": "RUSSYN",
+    "idioma": "Ruso",
+    "archivo": "russynodal.json.gz",
+    "peso_mb": 1.67,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/russynodal.json.gz"
+  },
+  {
+    "id": "rwebster",
+    "nombre": "RWebster",
+    "abreviatura": "RWEBST",
+    "idioma": "English / Otros",
+    "archivo": "rwebster.json.gz",
+    "peso_mb": 1.22,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rwebster.json.gz"
+  },
+  {
+    "id": "slochraska",
+    "nombre": "SloChraska",
+    "abreviatura": "SLOCHR",
+    "idioma": "English / Otros",
+    "archivo": "slochraska.json.gz",
+    "peso_mb": 1.28,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/slochraska.json.gz"
+  },
+  {
+    "id": "slokjv",
+    "nombre": "SloKJV",
+    "abreviatura": "SLOKJV",
+    "idioma": "English / Otros",
+    "archivo": "slokjv.json.gz",
+    "peso_mb": 1.32,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/slokjv.json.gz"
+  },
+  {
+    "id": "sloojacano",
+    "nombre": "SloOjacano",
+    "abreviatura": "SLOOJA",
+    "idioma": "English / Otros",
+    "archivo": "sloojacano.json.gz",
+    "peso_mb": 0.12,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sloojacano.json.gz"
+  },
+  {
+    "id": "slostritar",
+    "nombre": "SloStritar",
+    "abreviatura": "SLOSTR",
+    "idioma": "English / Otros",
+    "archivo": "slostritar.json.gz",
+    "peso_mb": 0.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/slostritar.json.gz"
+  },
+  {
+    "id": "smlbl2008",
+    "nombre": "sml_BL_2008",
+    "abreviatura": "SMLBL2",
+    "idioma": "English / Otros",
+    "archivo": "smlbl2008.json.gz",
+    "peso_mb": 0.63,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/smlbl2008.json.gz"
+  },
+  {
+    "id": "sp",
+    "nombre": "SP",
+    "abreviatura": "SP",
+    "idioma": "English / Otros",
+    "archivo": "sp.json.gz",
+    "peso_mb": 0.17,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sp.json.gz"
+  },
+  {
+    "id": "spaplatense",
+    "nombre": "SpaPlatense",
+    "abreviatura": "SPAPLA",
+    "idioma": "Español",
+    "archivo": "spaplatense.json.gz",
+    "peso_mb": 1.51,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/spaplatense.json.gz"
+  },
+  {
+    "id": "sparv",
+    "nombre": "SpaRV",
+    "abreviatura": "SPARV",
+    "idioma": "Español",
+    "archivo": "sparv.json.gz",
+    "peso_mb": 1.25,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sparv.json.gz"
+  },
+  {
+    "id": "sparv1865",
+    "nombre": "SpaRV1865",
+    "abreviatura": "SPARV1",
+    "idioma": "Español",
+    "archivo": "sparv1865.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sparv1865.json.gz"
+  },
+  {
+    "id": "sparvg",
+    "nombre": "SpaRVG",
+    "abreviatura": "SPARVG",
+    "idioma": "Español",
+    "archivo": "sparvg.json.gz",
+    "peso_mb": 0.01,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sparvg.json.gz"
+  },
+  {
+    "id": "srkdekavski",
+    "nombre": "SrKDEkavski",
+    "abreviatura": "SRKDEK",
+    "idioma": "English / Otros",
+    "archivo": "srkdekavski.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/srkdekavski.json.gz"
+  },
+  {
+    "id": "srkdijekav",
+    "nombre": "SrKDIjekav",
+    "abreviatura": "SRKDIJ",
+    "idioma": "English / Otros",
+    "archivo": "srkdijekav.json.gz",
+    "peso_mb": 1.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/srkdijekav.json.gz"
+  },
+  {
+    "id": "statresgnt",
+    "nombre": "StatResGNT",
+    "abreviatura": "STATRE",
+    "idioma": "Griego (Original)",
+    "archivo": "statresgnt.json.gz",
+    "peso_mb": 0.31,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/statresgnt.json.gz"
+  },
+  {
+    "id": "swe1917",
+    "nombre": "Swe1917",
+    "abreviatura": "SWE191",
+    "idioma": "English / Otros",
+    "archivo": "swe1917.json.gz",
+    "peso_mb": 1.51,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/swe1917.json.gz"
+  },
+  {
+    "id": "swekarlxii",
+    "nombre": "SweKarlXII",
+    "abreviatura": "SWEKAR",
+    "idioma": "English / Otros",
+    "archivo": "swekarlxii.json.gz",
+    "peso_mb": 0.91,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/swekarlxii.json.gz"
+  },
+  {
+    "id": "swekarlxii1873",
+    "nombre": "SweKarlXII1873",
+    "abreviatura": "SWEKAR",
+    "idioma": "English / Otros",
+    "archivo": "swekarlxii1873.json.gz",
+    "peso_mb": 1.26,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/swekarlxii1873.json.gz"
+  },
+  {
+    "id": "tagangbiblia",
+    "nombre": "TagAngBiblia",
+    "abreviatura": "TAGANG",
+    "idioma": "English / Otros",
+    "archivo": "tagangbiblia.json.gz",
+    "peso_mb": 1.29,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tagangbiblia.json.gz"
+  },
+  {
+    "id": "tausug",
+    "nombre": "Tausug",
+    "abreviatura": "TAUSUG",
+    "idioma": "English / Otros",
+    "archivo": "tausug.json.gz",
+    "peso_mb": 0.44,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tausug.json.gz"
+  },
+  {
+    "id": "thaikjv",
+    "nombre": "ThaiKJV",
+    "abreviatura": "THAIKJ",
+    "idioma": "English / Otros",
+    "archivo": "thaikjv.json.gz",
+    "peso_mb": 1.69,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/thaikjv.json.gz"
+  },
+  {
+    "id": "tpikjpb",
+    "nombre": "TpiKJPB",
+    "abreviatura": "TPIKJP",
+    "idioma": "English / Otros",
+    "archivo": "tpikjpb.json.gz",
+    "peso_mb": 1.2,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tpikjpb.json.gz"
+  },
+  {
+    "id": "tr",
+    "nombre": "TR",
+    "abreviatura": "TR",
+    "idioma": "Griego (Original)",
+    "archivo": "tr.json.gz",
+    "peso_mb": 0.34,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tr.json.gz"
+  },
+  {
+    "id": "twenty",
+    "nombre": "Twenty",
+    "abreviatura": "TWENTY",
+    "idioma": "English / Otros",
+    "archivo": "twenty.json.gz",
+    "peso_mb": 0.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/twenty.json.gz"
+  },
+  {
+    "id": "tyndale",
+    "nombre": "Tyndale",
+    "abreviatura": "TYNDAL",
+    "idioma": "English / Otros",
+    "archivo": "tyndale.json.gz",
+    "peso_mb": 0.32,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tyndale.json.gz"
+  },
+  {
+    "id": "ukjv",
+    "nombre": "UKJV",
+    "abreviatura": "UKJV",
+    "idioma": "English / Otros",
+    "archivo": "ukjv.json.gz",
+    "peso_mb": 1.23,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/ukjv.json.gz"
+  },
+  {
+    "id": "ukrogienko",
+    "nombre": "UkrOgienko",
+    "abreviatura": "UKROGI",
+    "idioma": "Ucraniano",
+    "archivo": "ukrogienko.json.gz",
+    "peso_mb": 1.5,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/ukrogienko.json.gz"
+  },
+  {
+    "id": "viet",
+    "nombre": "Viet",
+    "abreviatura": "VIET",
+    "idioma": "English / Otros",
+    "archivo": "viet.json.gz",
+    "peso_mb": 1.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/viet.json.gz"
+  },
+  {
+    "id": "vlsjont",
+    "nombre": "vlsJoNT",
+    "abreviatura": "VLSJON",
+    "idioma": "English / Otros",
+    "archivo": "vlsjont.json.gz",
+    "peso_mb": 0.33,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vlsjont.json.gz"
+  },
+  {
+    "id": "vulgate",
+    "nombre": "Vulgate",
+    "abreviatura": "VULGAT",
+    "idioma": "Latín",
+    "archivo": "vulgate.json.gz",
+    "peso_mb": 1.32,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgate.json.gz"
+  },
+  {
+    "id": "vulgclementine",
+    "nombre": "VulgClementine",
+    "abreviatura": "VULGCL",
+    "idioma": "Latín",
+    "archivo": "vulgclementine.json.gz",
+    "peso_mb": 1.37,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgclementine.json.gz"
+  },
+  {
+    "id": "vulgconte",
+    "nombre": "VulgConte",
+    "abreviatura": "VULGCO",
+    "idioma": "Latín",
+    "archivo": "vulgconte.json.gz",
+    "peso_mb": 1.37,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgconte.json.gz"
+  },
+  {
+    "id": "vulghetzenauer",
+    "nombre": "VulgHetzenauer",
+    "abreviatura": "VULGHE",
+    "idioma": "Latín",
+    "archivo": "vulghetzenauer.json.gz",
+    "peso_mb": 1.37,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulghetzenauer.json.gz"
+  },
+  {
+    "id": "vulgsistine",
+    "nombre": "VulgSistine",
+    "abreviatura": "VULGSI",
+    "idioma": "Latín",
+    "archivo": "vulgsistine.json.gz",
+    "peso_mb": 1.37,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgsistine.json.gz"
+  },
+  {
+    "id": "webster",
+    "nombre": "Webster",
+    "abreviatura": "WEBSTE",
+    "idioma": "English / Otros",
+    "archivo": "webster.json.gz",
+    "peso_mb": 1.25,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/webster.json.gz"
+  },
+  {
+    "id": "wlc",
+    "nombre": "WLC",
+    "abreviatura": "WLC",
+    "idioma": "Hebreo (Original)",
+    "archivo": "wlc.json.gz",
+    "peso_mb": 1.35,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/wlc.json.gz"
+  },
+  {
+    "id": "wulfila",
+    "nombre": "Wulfila",
+    "abreviatura": "WULFIL",
+    "idioma": "English / Otros",
+    "archivo": "wulfila.json.gz",
+    "peso_mb": 0.2,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/wulfila.json.gz"
+  },
+  {
+    "id": "wycliffe",
+    "nombre": "Wycliffe",
+    "abreviatura": "WYCLIF",
+    "idioma": "English / Otros",
+    "archivo": "wycliffe.json.gz",
+    "peso_mb": 1.4,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/wycliffe.json.gz"
+  },
+  {
+    "id": "ylt",
+    "nombre": "YLT",
+    "abreviatura": "YLT",
+    "idioma": "English / Otros",
+    "archivo": "ylt.json.gz",
+    "peso_mb": 1.22,
+    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/ylt.json.gz"
+  }
+]
