@@ -2,1261 +2,1401 @@
   {
     "id": "acv",
     "nombre": "ACV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "ACV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "acv.json.gz",
     "peso_mb": 1.21,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/acv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/acv.json.gz"
   },
   {
     "id": "akjv",
-    "nombre": "AKJV",
+    "nombre": "American King James Version",
+    "descripcion": "Actualización ortográfica en inglés moderno de la KJV",
     "abreviatura": "AKJV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "akjv.json.gz",
     "peso_mb": 1.22,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/akjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/akjv.json.gz"
   },
   {
     "id": "alb",
-    "nombre": "Alb",
+    "nombre": "ALB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "ALB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "alb.json.gz",
     "peso_mb": 1.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/alb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/alb.json.gz"
   },
   {
     "id": "anderson",
-    "nombre": "Anderson",
+    "nombre": "ANDERSON",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "ANDERS",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "anderson.json.gz",
     "peso_mb": 0.31,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/anderson.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/anderson.json.gz"
   },
   {
     "id": "armeastern",
-    "nombre": "ArmEastern",
+    "nombre": "ARMEASTERN",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "ARMEAS",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "armeastern.json.gz",
     "peso_mb": 0.3,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/armeastern.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/armeastern.json.gz"
   },
   {
     "id": "asv",
-    "nombre": "ASV",
+    "nombre": "American Standard Version (1901)",
+    "descripcion": "Traducción literal clásica de estudio en inglés",
     "abreviatura": "ASV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "asv.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/asv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/asv.json.gz"
   },
   {
     "id": "bbe",
-    "nombre": "BBE",
+    "nombre": "Bible in Basic English",
+    "descripcion": "Inglés sencillo de 1,000 palabras para fácil lectura",
     "abreviatura": "BBE",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "bbe.json.gz",
     "peso_mb": 1.19,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/bbe.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/bbe.json.gz"
   },
   {
     "id": "beamrk",
-    "nombre": "BeaMRK",
+    "nombre": "BEAMRK",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "BEAMRK",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "beamrk.json.gz",
     "peso_mb": 0.04,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/beamrk.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/beamrk.json.gz"
   },
   {
     "id": "bsb",
-    "nombre": "BSB",
+    "nombre": "Berean Standard Bible",
+    "descripcion": "Traducción moderna clara y fiel en inglés contemporáneo",
     "abreviatura": "BSB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "bsb.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/bsb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/bsb.json.gz"
   },
   {
     "id": "burjudson",
-    "nombre": "BurJudson",
+    "nombre": "BURJUDSON",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "BURJUD",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "burjudson.json.gz",
     "peso_mb": 1.63,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/burjudson.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/burjudson.json.gz"
   },
   {
     "id": "byz",
-    "nombre": "Byz",
+    "nombre": "Texto Bizantino Griego (2013)",
+    "descripcion": "Nuevo Testamento en Griego Koiné original",
     "abreviatura": "BYZ",
     "idioma": "Griego (Original)",
     "archivo": "byz.json.gz",
     "peso_mb": 0.34,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/byz.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/byz.json.gz"
   },
   {
     "id": "cebpinadayag",
-    "nombre": "CebPinadayag",
+    "nombre": "CEBPINADAYAG",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CEBPIN",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "cebpinadayag.json.gz",
     "peso_mb": 1.36,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/cebpinadayag.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/cebpinadayag.json.gz"
   },
   {
     "id": "che1860",
-    "nombre": "Che1860",
+    "nombre": "CHE1860",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CHE186",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "che1860.json.gz",
     "peso_mb": 0.36,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/che1860.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/che1860.json.gz"
   },
   {
     "id": "chisb",
-    "nombre": "ChiSB",
+    "nombre": "CHISB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CHISB",
     "idioma": "Chino",
     "archivo": "chisb.json.gz",
     "peso_mb": 1.47,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/chisb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/chisb.json.gz"
   },
   {
     "id": "chiun",
-    "nombre": "ChiUn",
+    "nombre": "CHIUN",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CHIUN",
     "idioma": "Chino",
     "archivo": "chiun.json.gz",
     "peso_mb": 1.27,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/chiun.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/chiun.json.gz"
   },
   {
     "id": "chiunl",
-    "nombre": "ChiUnL",
+    "nombre": "CHIUNL",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CHIUNL",
     "idioma": "Chino",
     "archivo": "chiunl.json.gz",
     "peso_mb": 0.94,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/chiunl.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/chiunl.json.gz"
   },
   {
     "id": "copsahbible2",
-    "nombre": "CopSahBible2",
+    "nombre": "COPSAHBIBLE2",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "COPSAH",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "copsahbible2.json.gz",
     "peso_mb": 0.98,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/copsahbible2.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/copsahbible2.json.gz"
   },
   {
     "id": "cpdv",
     "nombre": "CPDV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CPDV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "cpdv.json.gz",
     "peso_mb": 1.47,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/cpdv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/cpdv.json.gz"
   },
   {
     "id": "crosaric",
-    "nombre": "CroSaric",
+    "nombre": "CROSARIC",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CROSAR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "crosaric.json.gz",
     "peso_mb": 1.42,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/crosaric.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/crosaric.json.gz"
   },
   {
     "id": "cslelizabeth",
-    "nombre": "CSlElizabeth",
+    "nombre": "CSLELIZABETH",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CSLELI",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "cslelizabeth.json.gz",
     "peso_mb": 1.51,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/cslelizabeth.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/cslelizabeth.json.gz"
   },
   {
     "id": "czebkr",
-    "nombre": "CzeBKR",
+    "nombre": "CZEBKR",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CZEBKR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "czebkr.json.gz",
     "peso_mb": 1.34,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/czebkr.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/czebkr.json.gz"
   },
   {
     "id": "czecsp",
-    "nombre": "CzeCSP",
+    "nombre": "CZECSP",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "CZECSP",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "czecsp.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/czecsp.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/czecsp.json.gz"
   },
   {
     "id": "daot1871nt1907",
-    "nombre": "DaOT1871NT1907",
+    "nombre": "DAOT1871NT1907",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "DAOT18",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "daot1871nt1907.json.gz",
     "peso_mb": 1.24,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/daot1871nt1907.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/daot1871nt1907.json.gz"
   },
   {
     "id": "darby",
-    "nombre": "Darby",
+    "nombre": "DARBY",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "DARBY",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "darby.json.gz",
     "peso_mb": 1.24,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/darby.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/darby.json.gz"
   },
   {
     "id": "drc",
     "nombre": "DRC",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "DRC",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "drc.json.gz",
     "peso_mb": 1.39,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/drc.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/drc.json.gz"
   },
   {
     "id": "dutsvv",
-    "nombre": "DutSVV",
+    "nombre": "DUTSVV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "DUTSVV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "dutsvv.json.gz",
     "peso_mb": 1.26,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/dutsvv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/dutsvv.json.gz"
   },
   {
     "id": "dutsvva",
-    "nombre": "DutSVVA",
+    "nombre": "DUTSVVA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "DUTSVV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "dutsvva.json.gz",
     "peso_mb": 1.52,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/dutsvva.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/dutsvva.json.gz"
   },
   {
     "id": "esperanto",
-    "nombre": "Esperanto",
+    "nombre": "ESPERANTO",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "ESPERA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "esperanto.json.gz",
     "peso_mb": 1.19,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/esperanto.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/esperanto.json.gz"
   },
   {
     "id": "est",
-    "nombre": "Est",
+    "nombre": "EST",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "EST",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "est.json.gz",
     "peso_mb": 0.38,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/est.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/est.json.gz"
   },
   {
     "id": "finbiblia",
-    "nombre": "FinBiblia",
+    "nombre": "FINBIBLIA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FINBIB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "finbiblia.json.gz",
     "peso_mb": 1.43,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/finbiblia.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/finbiblia.json.gz"
   },
   {
     "id": "finpr",
-    "nombre": "FinPR",
+    "nombre": "FINPR",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FINPR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "finpr.json.gz",
     "peso_mb": 1.48,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/finpr.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/finpr.json.gz"
   },
   {
     "id": "finstlk2017",
-    "nombre": "FinSTLK2017",
+    "nombre": "FINSTLK2017",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FINSTL",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "finstlk2017.json.gz",
     "peso_mb": 1.31,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/finstlk2017.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/finstlk2017.json.gz"
   },
   {
     "id": "frebbb",
-    "nombre": "FreBBB",
+    "nombre": "FREBBB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FREBBB",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frebbb.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frebbb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frebbb.json.gz"
   },
   {
     "id": "frebdm1744",
-    "nombre": "FreBDM1744",
+    "nombre": "FREBDM1744",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FREBDM",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frebdm1744.json.gz",
     "peso_mb": 1.38,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frebdm1744.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frebdm1744.json.gz"
   },
   {
     "id": "frecrampon",
-    "nombre": "FreCrampon",
+    "nombre": "Bible Augustin Crampon (1923)",
+    "descripcion": "Traducción clásica de estudio en francés",
     "abreviatura": "FRECRA",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frecrampon.json.gz",
     "peso_mb": 1.52,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frecrampon.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frecrampon.json.gz"
   },
   {
     "id": "fregeneve1669",
-    "nombre": "FreGeneve1669",
+    "nombre": "FREGENEVE1669",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FREGEN",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "fregeneve1669.json.gz",
     "peso_mb": 0.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/fregeneve1669.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/fregeneve1669.json.gz"
   },
   {
     "id": "frejnd",
-    "nombre": "FreJND",
+    "nombre": "FREJND",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FREJND",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frejnd.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frejnd.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frejnd.json.gz"
   },
   {
     "id": "frelxx",
-    "nombre": "FreLXX",
+    "nombre": "FRELXX",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FRELXX",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frelxx.json.gz",
     "peso_mb": 1.31,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frelxx.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frelxx.json.gz"
   },
   {
     "id": "frelxxgiguet",
-    "nombre": "FreLXXGiguet",
+    "nombre": "FRELXXGIGUET",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FRELXX",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frelxxgiguet.json.gz",
     "peso_mb": 1.36,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frelxxgiguet.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frelxxgiguet.json.gz"
   },
   {
     "id": "freoltramare1874",
-    "nombre": "FreOltramare1874",
+    "nombre": "FREOLTRAMARE1874",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FREOLT",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "freoltramare1874.json.gz",
     "peso_mb": 0.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/freoltramare1874.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/freoltramare1874.json.gz"
   },
   {
     "id": "frepgr",
-    "nombre": "FrePGR",
+    "nombre": "FREPGR",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FREPGR",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frepgr.json.gz",
     "peso_mb": 1.38,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frepgr.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frepgr.json.gz"
   },
   {
     "id": "frestapfer1889",
-    "nombre": "FreStapfer1889",
+    "nombre": "FRESTAPFER1889",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "FRESTA",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "frestapfer1889.json.gz",
     "peso_mb": 0.36,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/frestapfer1889.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/frestapfer1889.json.gz"
   },
   {
     "id": "fresynodale1921",
-    "nombre": "FreSynodale1921",
+    "nombre": "Version Synodale (1921)",
+    "descripcion": "Traducción protestante clásica en francés",
     "abreviatura": "FRESYN",
-    "idioma": "Français",
+    "idioma": "Francés",
     "archivo": "fresynodale1921.json.gz",
     "peso_mb": 0.43,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/fresynodale1921.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/fresynodale1921.json.gz"
   },
   {
     "id": "geneva1599",
-    "nombre": "Geneva1599",
+    "nombre": "GENEVA1599",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GENEVA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "geneva1599.json.gz",
     "peso_mb": 1.26,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/geneva1599.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/geneva1599.json.gz"
   },
   {
     "id": "geralbrecht",
-    "nombre": "GerAlbrecht",
+    "nombre": "GERALBRECHT",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERALB",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "geralbrecht.json.gz",
     "peso_mb": 0.47,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/geralbrecht.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/geralbrecht.json.gz"
   },
   {
     "id": "gerbolut",
-    "nombre": "GerBoLut",
+    "nombre": "Luther Bibel (1545)",
+    "descripcion": "Traducción histórica de Martín Lutero en alemán",
     "abreviatura": "GERBOL",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gerbolut.json.gz",
     "peso_mb": 1.3,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerbolut.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gerbolut.json.gz"
   },
   {
     "id": "gerelb1871",
-    "nombre": "GerElb1871",
+    "nombre": "GERELB1871",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERELB",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gerelb1871.json.gz",
     "peso_mb": 1.34,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerelb1871.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gerelb1871.json.gz"
   },
   {
     "id": "gerelb1905",
-    "nombre": "GerElb1905",
+    "nombre": "GERELB1905",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERELB",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gerelb1905.json.gz",
     "peso_mb": 1.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerelb1905.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gerelb1905.json.gz"
   },
   {
     "id": "gergruenewald",
-    "nombre": "GerGruenewald",
+    "nombre": "GERGRUENEWALD",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERGRU",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gergruenewald.json.gz",
     "peso_mb": 1.4,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gergruenewald.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gergruenewald.json.gz"
   },
   {
     "id": "gerleona28",
-    "nombre": "GerLeoNA28",
+    "nombre": "GERLEONA28",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERLEO",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gerleona28.json.gz",
     "peso_mb": 0.36,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerleona28.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gerleona28.json.gz"
   },
   {
     "id": "germenge",
-    "nombre": "GerMenge",
+    "nombre": "GERMENGE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERMEN",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "germenge.json.gz",
     "peso_mb": 1.75,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/germenge.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/germenge.json.gz"
   },
   {
     "id": "geroffbist",
-    "nombre": "GerOffBiSt",
+    "nombre": "GEROFFBIST",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GEROFF",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "geroffbist.json.gz",
     "peso_mb": 0.46,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/geroffbist.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/geroffbist.json.gz"
   },
   {
     "id": "gersch",
-    "nombre": "GerSch",
+    "nombre": "Schlachter Bibel (1951)",
+    "descripcion": "Traducción clásica de estudio en alemán",
     "abreviatura": "GERSCH",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gersch.json.gz",
     "peso_mb": 1.37,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gersch.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gersch.json.gz"
   },
   {
     "id": "gertafel",
-    "nombre": "GerTafel",
+    "nombre": "GERTAFEL",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERTAF",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gertafel.json.gz",
     "peso_mb": 1.14,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gertafel.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gertafel.json.gz"
   },
   {
     "id": "gertextbibel",
-    "nombre": "GerTextbibel",
+    "nombre": "GERTEXTBIBEL",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERTEX",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gertextbibel.json.gz",
     "peso_mb": 1.42,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gertextbibel.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gertextbibel.json.gz"
   },
   {
     "id": "gerzurcher",
-    "nombre": "GerZurcher",
+    "nombre": "GERZURCHER",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GERZUR",
-    "idioma": "Deutsch",
+    "idioma": "Alemán",
     "archivo": "gerzurcher.json.gz",
     "peso_mb": 1.5,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/gerzurcher.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/gerzurcher.json.gz"
   },
   {
     "id": "grevamvas",
-    "nombre": "GreVamvas",
+    "nombre": "GREVAMVAS",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "GREVAM",
     "idioma": "Griego (Original)",
     "archivo": "grevamvas.json.gz",
     "peso_mb": 1.61,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/grevamvas.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/grevamvas.json.gz"
   },
   {
     "id": "haitian",
-    "nombre": "Haitian",
+    "nombre": "HAITIAN",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "HAITIA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "haitian.json.gz",
     "peso_mb": 1.28,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/haitian.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/haitian.json.gz"
   },
   {
     "id": "haweis",
-    "nombre": "Haweis",
+    "nombre": "HAWEIS",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "HAWEIS",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "haweis.json.gz",
     "peso_mb": 0.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/haweis.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/haweis.json.gz"
   },
   {
     "id": "hebmodern",
-    "nombre": "HebModern",
+    "nombre": "HEBMODERN",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "HEBMOD",
     "idioma": "Hebreo (Original)",
     "archivo": "hebmodern.json.gz",
     "peso_mb": 0.95,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/hebmodern.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/hebmodern.json.gz"
   },
   {
     "id": "hunkar",
-    "nombre": "HunKar",
+    "nombre": "HUNKAR",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "HUNKAR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "hunkar.json.gz",
     "peso_mb": 1.38,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/hunkar.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/hunkar.json.gz"
   },
   {
     "id": "japbungo",
-    "nombre": "JapBungo",
+    "nombre": "JAPBUNGO",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "JAPBUN",
     "idioma": "Japonés",
     "archivo": "japbungo.json.gz",
     "peso_mb": 1.29,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/japbungo.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/japbungo.json.gz"
   },
   {
     "id": "japdenmo",
-    "nombre": "JapDenmo",
+    "nombre": "JAPDENMO",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "JAPDEN",
     "idioma": "Japonés",
     "archivo": "japdenmo.json.gz",
     "peso_mb": 0.25,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/japdenmo.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/japdenmo.json.gz"
   },
   {
     "id": "japkougo",
-    "nombre": "JapKougo",
+    "nombre": "JAPKOUGO",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "JAPKOU",
     "idioma": "Japonés",
     "archivo": "japkougo.json.gz",
     "peso_mb": 1.32,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/japkougo.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/japkougo.json.gz"
   },
   {
     "id": "jps",
     "nombre": "JPS",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "JPS",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "jps.json.gz",
     "peso_mb": 0.93,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/jps.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/jps.json.gz"
   },
   {
     "id": "jubilee2000",
-    "nombre": "Jubilee2000",
+    "nombre": "JUBILEE2000",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "JUBILE",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "jubilee2000.json.gz",
     "peso_mb": 1.26,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/jubilee2000.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/jubilee2000.json.gz"
   },
   {
     "id": "kjv",
-    "nombre": "KJV",
+    "nombre": "King James Version (1769)",
+    "descripcion": "Traducción tradicional en inglés con números Strong",
     "abreviatura": "KJV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "kjv.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/kjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/kjv.json.gz"
   },
   {
     "id": "kjva",
     "nombre": "KJVA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "KJVA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "kjva.json.gz",
     "peso_mb": 1.42,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/kjva.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/kjva.json.gz"
   },
   {
     "id": "kjvpce",
     "nombre": "KJVPCE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "KJVPCE",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "kjvpce.json.gz",
     "peso_mb": 1.24,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/kjvpce.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/kjvpce.json.gz"
   },
   {
     "id": "klv",
     "nombre": "KLV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "KLV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "klv.json.gz",
     "peso_mb": 1.24,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/klv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/klv.json.gz"
   },
   {
     "id": "korhkjv",
-    "nombre": "KorHKJV",
+    "nombre": "KORHKJV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "KORHKJ",
     "idioma": "Coreano",
     "archivo": "korhkjv.json.gz",
     "peso_mb": 1.38,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/korhkjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/korhkjv.json.gz"
   },
   {
     "id": "korrv",
-    "nombre": "KorRV",
+    "nombre": "KORRV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "KORRV",
     "idioma": "Coreano",
     "archivo": "korrv.json.gz",
     "peso_mb": 1.25,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/korrv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/korrv.json.gz"
   },
   {
     "id": "leb",
-    "nombre": "LEB",
+    "nombre": "Lexham English Bible",
+    "descripcion": "Traducción académica transparente desde idiomas originales",
     "abreviatura": "LEB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "leb.json.gz",
     "peso_mb": 1.27,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/leb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/leb.json.gz"
   },
   {
     "id": "litv",
     "nombre": "LITV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "LITV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "litv.json.gz",
     "peso_mb": 1.21,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/litv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/litv.json.gz"
   },
   {
     "id": "lvgluck8",
-    "nombre": "LvGluck8",
+    "nombre": "LVGLUCK8",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "LVGLUC",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "lvgluck8.json.gz",
     "peso_mb": 1.27,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/lvgluck8.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/lvgluck8.json.gz"
   },
   {
     "id": "mal1910",
-    "nombre": "Mal1910",
+    "nombre": "MAL1910",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "MAL191",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "mal1910.json.gz",
     "peso_mb": 1.58,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mal1910.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/mal1910.json.gz"
   },
   {
     "id": "manxgaelic",
-    "nombre": "ManxGaelic",
+    "nombre": "MANXGAELIC",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "MANXGA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "manxgaelic.json.gz",
     "peso_mb": 0.14,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/manxgaelic.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/manxgaelic.json.gz"
   },
   {
     "id": "maori",
-    "nombre": "Maori",
+    "nombre": "MAORI",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "MAORI",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "maori.json.gz",
     "peso_mb": 1.2,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/maori.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/maori.json.gz"
   },
   {
     "id": "mapm",
-    "nombre": "MapM",
+    "nombre": "MAPM",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "MAPM",
     "idioma": "Hebreo (Original)",
     "archivo": "mapm.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mapm.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/mapm.json.gz"
   },
   {
     "id": "mg1865",
-    "nombre": "Mg1865",
+    "nombre": "MG1865",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "MG1865",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "mg1865.json.gz",
     "peso_mb": 1.21,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mg1865.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/mg1865.json.gz"
   },
   {
     "id": "mkjv",
     "nombre": "MKJV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "MKJV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "mkjv.json.gz",
     "peso_mb": 1.2,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/mkjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/mkjv.json.gz"
   },
   {
     "id": "nheb",
     "nombre": "NHEB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NHEB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "nheb.json.gz",
     "peso_mb": 1.22,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nheb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/nheb.json.gz"
   },
   {
     "id": "nhebje",
     "nombre": "NHEBJE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NHEBJE",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "nhebje.json.gz",
     "peso_mb": 1.22,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nhebje.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/nhebje.json.gz"
   },
   {
     "id": "nhebme",
     "nombre": "NHEBME",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NHEBME",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "nhebme.json.gz",
     "peso_mb": 1.22,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nhebme.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/nhebme.json.gz"
   },
   {
     "id": "nlcanisius1939",
-    "nombre": "NlCanisius1939",
+    "nombre": "NLCANISIUS1939",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NLCANI",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "nlcanisius1939.json.gz",
     "peso_mb": 1.5,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/nlcanisius1939.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/nlcanisius1939.json.gz"
   },
   {
     "id": "norsk",
-    "nombre": "Norsk",
+    "nombre": "NORSK",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NORSK",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "norsk.json.gz",
     "peso_mb": 1.21,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/norsk.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/norsk.json.gz"
   },
   {
     "id": "norsmb",
-    "nombre": "NorSMB",
+    "nombre": "NORSMB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NORSMB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "norsmb.json.gz",
     "peso_mb": 1.27,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/norsmb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/norsmb.json.gz"
   },
   {
     "id": "noyes",
-    "nombre": "Noyes",
+    "nombre": "NOYES",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "NOYES",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "noyes.json.gz",
     "peso_mb": 0.71,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/noyes.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/noyes.json.gz"
   },
   {
     "id": "oeb",
     "nombre": "OEB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "OEB",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "oeb.json.gz",
     "peso_mb": 0.42,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/oeb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/oeb.json.gz"
   },
   {
     "id": "oebcth",
-    "nombre": "OEBcth",
+    "nombre": "OEBCTH",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "OEBCTH",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "oebcth.json.gz",
     "peso_mb": 0.42,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/oebcth.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/oebcth.json.gz"
   },
   {
     "id": "peshitta",
-    "nombre": "Peshitta",
+    "nombre": "Peshitta Siríaca",
+    "descripcion": "Versión antigua en arameo / siríaco",
     "abreviatura": "PESHIT",
     "idioma": "Arameo / Siríaco",
     "archivo": "peshitta.json.gz",
     "peso_mb": 0.26,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/peshitta.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/peshitta.json.gz"
   },
   {
     "id": "pohnold",
-    "nombre": "PohnOld",
+    "nombre": "POHNOLD",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "POHNOL",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "pohnold.json.gz",
     "peso_mb": 0.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/pohnold.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/pohnold.json.gz"
   },
   {
     "id": "polgdanska",
-    "nombre": "PolGdanska",
+    "nombre": "POLGDANSKA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "POLGDA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "polgdanska.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/polgdanska.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/polgdanska.json.gz"
   },
   {
     "id": "polugdanska",
-    "nombre": "PolUGdanska",
+    "nombre": "POLUGDANSKA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "POLUGD",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "polugdanska.json.gz",
     "peso_mb": 1.31,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/polugdanska.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/polugdanska.json.gz"
   },
   {
     "id": "porblivre",
-    "nombre": "PorBLivre",
+    "nombre": "Bíblia Livre (Português)",
+    "descripcion": "Traducción moderna de acceso libre en portugués",
     "abreviatura": "PORBLI",
-    "idioma": "Português",
+    "idioma": "Portugués",
     "archivo": "porblivre.json.gz",
     "peso_mb": 1.24,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/porblivre.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/porblivre.json.gz"
   },
   {
     "id": "porblivretr",
-    "nombre": "PorBLivreTR",
+    "nombre": "PORBLIVRETR",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "PORBLI",
-    "idioma": "Português",
+    "idioma": "Portugués",
     "archivo": "porblivretr.json.gz",
     "peso_mb": 1.24,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/porblivretr.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/porblivretr.json.gz"
   },
   {
     "id": "pornva",
-    "nombre": "PorNVA",
+    "nombre": "Nova Versão de Acesso Livre",
+    "descripcion": "Versión contemporánea clara en portugués",
     "abreviatura": "PORNVA",
-    "idioma": "Português",
+    "idioma": "Portugués",
     "archivo": "pornva.json.gz",
     "peso_mb": 1.34,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/pornva.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/pornva.json.gz"
   },
   {
     "id": "rlt",
     "nombre": "RLT",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "RLT",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "rlt.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rlt.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/rlt.json.gz"
   },
   {
     "id": "rnkjv",
     "nombre": "RNKJV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "RNKJV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "rnkjv.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rnkjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/rnkjv.json.gz"
   },
   {
     "id": "rotherham",
-    "nombre": "Rotherham",
+    "nombre": "ROTHERHAM",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "ROTHER",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "rotherham.json.gz",
     "peso_mb": 1.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rotherham.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/rotherham.json.gz"
   },
   {
     "id": "rusmakarij",
-    "nombre": "RusMakarij",
+    "nombre": "RUSMAKARIJ",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "RUSMAK",
     "idioma": "Ruso",
     "archivo": "rusmakarij.json.gz",
     "peso_mb": 0.27,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rusmakarij.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/rusmakarij.json.gz"
   },
   {
     "id": "russynodal",
-    "nombre": "RusSynodal",
+    "nombre": "RUSSYNODAL",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "RUSSYN",
     "idioma": "Ruso",
     "archivo": "russynodal.json.gz",
     "peso_mb": 1.67,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/russynodal.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/russynodal.json.gz"
   },
   {
     "id": "rwebster",
-    "nombre": "RWebster",
+    "nombre": "RWEBSTER",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "RWEBST",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "rwebster.json.gz",
     "peso_mb": 1.22,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/rwebster.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/rwebster.json.gz"
   },
   {
     "id": "slochraska",
-    "nombre": "SloChraska",
+    "nombre": "SLOCHRASKA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SLOCHR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "slochraska.json.gz",
     "peso_mb": 1.28,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/slochraska.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/slochraska.json.gz"
   },
   {
     "id": "slokjv",
-    "nombre": "SloKJV",
+    "nombre": "SLOKJV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SLOKJV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "slokjv.json.gz",
     "peso_mb": 1.32,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/slokjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/slokjv.json.gz"
   },
   {
     "id": "sloojacano",
-    "nombre": "SloOjacano",
+    "nombre": "SLOOJACANO",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SLOOJA",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "sloojacano.json.gz",
     "peso_mb": 0.12,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sloojacano.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/sloojacano.json.gz"
   },
   {
     "id": "slostritar",
-    "nombre": "SloStritar",
+    "nombre": "SLOSTRITAR",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SLOSTR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "slostritar.json.gz",
     "peso_mb": 0.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/slostritar.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/slostritar.json.gz"
   },
   {
     "id": "smlbl2008",
     "nombre": "sml_BL_2008",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SMLBL2",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "smlbl2008.json.gz",
     "peso_mb": 0.63,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/smlbl2008.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/smlbl2008.json.gz"
   },
   {
     "id": "sp",
     "nombre": "SP",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SP",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "sp.json.gz",
     "peso_mb": 0.17,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sp.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/sp.json.gz"
   },
   {
     "id": "spaplatense",
-    "nombre": "SpaPlatense",
+    "nombre": "Biblia Platense (Straubinger)",
+    "descripcion": "Traducción literaria al español por Mons. Juan Straubinger",
     "abreviatura": "SPAPLA",
     "idioma": "Español",
     "archivo": "spaplatense.json.gz",
     "peso_mb": 1.51,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/spaplatense.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/spaplatense.json.gz"
   },
   {
     "id": "sparv",
-    "nombre": "SpaRV",
+    "nombre": "Reina-Valera 1909",
+    "descripcion": "Traducción clásica histórica en español (Dominio Público)",
     "abreviatura": "SPARV",
     "idioma": "Español",
     "archivo": "sparv.json.gz",
     "peso_mb": 1.25,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sparv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/sparv.json.gz"
   },
   {
     "id": "sparv1865",
-    "nombre": "SpaRV1865",
+    "nombre": "Reina-Valera 1865",
+    "descripcion": "Edición clásica con arreglos ortográficos en español",
     "abreviatura": "SPARV1",
     "idioma": "Español",
     "archivo": "sparv1865.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sparv1865.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/sparv1865.json.gz"
   },
   {
     "id": "sparvg",
-    "nombre": "SpaRVG",
+    "nombre": "Reina-Valera Gómez",
+    "descripcion": "Revisión contemporánea en español basada en Textus Receptus",
     "abreviatura": "SPARVG",
     "idioma": "Español",
     "archivo": "sparvg.json.gz",
     "peso_mb": 0.01,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/sparvg.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/sparvg.json.gz"
   },
   {
     "id": "srkdekavski",
-    "nombre": "SrKDEkavski",
+    "nombre": "SRKDEKAVSKI",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SRKDEK",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "srkdekavski.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/srkdekavski.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/srkdekavski.json.gz"
   },
   {
     "id": "srkdijekav",
-    "nombre": "SrKDIjekav",
+    "nombre": "SRKDIJEKAV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SRKDIJ",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "srkdijekav.json.gz",
     "peso_mb": 1.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/srkdijekav.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/srkdijekav.json.gz"
   },
   {
     "id": "statresgnt",
-    "nombre": "StatResGNT",
+    "nombre": "STATRESGNT",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "STATRE",
     "idioma": "Griego (Original)",
     "archivo": "statresgnt.json.gz",
     "peso_mb": 0.31,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/statresgnt.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/statresgnt.json.gz"
   },
   {
     "id": "swe1917",
-    "nombre": "Swe1917",
+    "nombre": "SWE1917",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SWE191",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "swe1917.json.gz",
     "peso_mb": 1.51,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/swe1917.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/swe1917.json.gz"
   },
   {
     "id": "swekarlxii",
-    "nombre": "SweKarlXII",
+    "nombre": "SWEKARLXII",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SWEKAR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "swekarlxii.json.gz",
     "peso_mb": 0.91,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/swekarlxii.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/swekarlxii.json.gz"
   },
   {
     "id": "swekarlxii1873",
-    "nombre": "SweKarlXII1873",
+    "nombre": "SWEKARLXII1873",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "SWEKAR",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "swekarlxii1873.json.gz",
     "peso_mb": 1.26,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/swekarlxii1873.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/swekarlxii1873.json.gz"
   },
   {
     "id": "tagangbiblia",
-    "nombre": "TagAngBiblia",
+    "nombre": "TAGANGBIBLIA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "TAGANG",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "tagangbiblia.json.gz",
     "peso_mb": 1.29,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tagangbiblia.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/tagangbiblia.json.gz"
   },
   {
     "id": "tausug",
-    "nombre": "Tausug",
+    "nombre": "TAUSUG",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "TAUSUG",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "tausug.json.gz",
     "peso_mb": 0.44,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tausug.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/tausug.json.gz"
   },
   {
     "id": "thaikjv",
-    "nombre": "ThaiKJV",
+    "nombre": "THAIKJV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "THAIKJ",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "thaikjv.json.gz",
     "peso_mb": 1.69,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/thaikjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/thaikjv.json.gz"
   },
   {
     "id": "tpikjpb",
-    "nombre": "TpiKJPB",
+    "nombre": "TPIKJPB",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "TPIKJP",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "tpikjpb.json.gz",
     "peso_mb": 1.2,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tpikjpb.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/tpikjpb.json.gz"
   },
   {
     "id": "tr",
-    "nombre": "TR",
+    "nombre": "Textus Receptus (1550/1894)",
+    "descripcion": "Nuevo Testamento Griego base de la Reforma",
     "abreviatura": "TR",
     "idioma": "Griego (Original)",
     "archivo": "tr.json.gz",
     "peso_mb": 0.34,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tr.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/tr.json.gz"
   },
   {
     "id": "twenty",
-    "nombre": "Twenty",
+    "nombre": "TWENTY",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "TWENTY",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "twenty.json.gz",
     "peso_mb": 0.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/twenty.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/twenty.json.gz"
   },
   {
     "id": "tyndale",
-    "nombre": "Tyndale",
+    "nombre": "TYNDALE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "TYNDAL",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "tyndale.json.gz",
     "peso_mb": 0.32,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/tyndale.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/tyndale.json.gz"
   },
   {
     "id": "ukjv",
     "nombre": "UKJV",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "UKJV",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "ukjv.json.gz",
     "peso_mb": 1.23,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/ukjv.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/ukjv.json.gz"
   },
   {
     "id": "ukrogienko",
-    "nombre": "UkrOgienko",
+    "nombre": "UKROGIENKO",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "UKROGI",
     "idioma": "Ucraniano",
     "archivo": "ukrogienko.json.gz",
     "peso_mb": 1.5,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/ukrogienko.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/ukrogienko.json.gz"
   },
   {
     "id": "viet",
-    "nombre": "Viet",
+    "nombre": "VIET",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "VIET",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "viet.json.gz",
     "peso_mb": 1.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/viet.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/viet.json.gz"
   },
   {
     "id": "vlsjont",
-    "nombre": "vlsJoNT",
+    "nombre": "VLSJONT",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "VLSJON",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "vlsjont.json.gz",
     "peso_mb": 0.33,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vlsjont.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/vlsjont.json.gz"
   },
   {
     "id": "vulgate",
-    "nombre": "Vulgate",
+    "nombre": "Vulgata Latina",
+    "descripcion": "Traducción histórica al latín de San Jerónimo",
     "abreviatura": "VULGAT",
     "idioma": "Latín",
     "archivo": "vulgate.json.gz",
     "peso_mb": 1.32,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgate.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/vulgate.json.gz"
   },
   {
     "id": "vulgclementine",
-    "nombre": "VulgClementine",
+    "nombre": "VULGCLEMENTINE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "VULGCL",
     "idioma": "Latín",
     "archivo": "vulgclementine.json.gz",
     "peso_mb": 1.37,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgclementine.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/vulgclementine.json.gz"
   },
   {
     "id": "vulgconte",
-    "nombre": "VulgConte",
+    "nombre": "VULGCONTE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "VULGCO",
     "idioma": "Latín",
     "archivo": "vulgconte.json.gz",
     "peso_mb": 1.37,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgconte.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/vulgconte.json.gz"
   },
   {
     "id": "vulghetzenauer",
-    "nombre": "VulgHetzenauer",
+    "nombre": "VULGHETZENAUER",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "VULGHE",
     "idioma": "Latín",
     "archivo": "vulghetzenauer.json.gz",
     "peso_mb": 1.37,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulghetzenauer.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/vulghetzenauer.json.gz"
   },
   {
     "id": "vulgsistine",
-    "nombre": "VulgSistine",
+    "nombre": "VULGSISTINE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "VULGSI",
     "idioma": "Latín",
     "archivo": "vulgsistine.json.gz",
     "peso_mb": 1.37,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/vulgsistine.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/vulgsistine.json.gz"
   },
   {
     "id": "webster",
-    "nombre": "Webster",
+    "nombre": "WEBSTER",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "WEBSTE",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "webster.json.gz",
     "peso_mb": 1.25,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/webster.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/webster.json.gz"
   },
   {
     "id": "wlc",
-    "nombre": "WLC",
+    "nombre": "Westminster Leningrad Codex",
+    "descripcion": "Antiguo Testamento en Hebreo Masorético original",
     "abreviatura": "WLC",
     "idioma": "Hebreo (Original)",
     "archivo": "wlc.json.gz",
     "peso_mb": 1.35,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/wlc.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/wlc.json.gz"
   },
   {
     "id": "wulfila",
-    "nombre": "Wulfila",
+    "nombre": "WULFILA",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "WULFIL",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "wulfila.json.gz",
     "peso_mb": 0.2,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/wulfila.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/wulfila.json.gz"
   },
   {
     "id": "wycliffe",
-    "nombre": "Wycliffe",
+    "nombre": "WYCLIFFE",
+    "descripcion": "Edición bíblica completa (Antiguo y Nuevo Testamento)",
     "abreviatura": "WYCLIF",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "wycliffe.json.gz",
     "peso_mb": 1.4,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/wycliffe.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/wycliffe.json.gz"
   },
   {
     "id": "ylt",
-    "nombre": "YLT",
+    "nombre": "Young's Literal Translation (1898)",
+    "descripcion": "Traducción estrictamente literal tiempo por tiempo en inglés",
     "abreviatura": "YLT",
-    "idioma": "English / Otros",
+    "idioma": "Inglés / Internacional",
     "archivo": "ylt.json.gz",
     "peso_mb": 1.22,
-    "url": "https://raw.githubusercontent.com/TU_USUARIO_GITHUB/mision-paz-biblias/main/ylt.json.gz"
+    "url": "https://raw.githubusercontent.com/sicoinco2/mision-paz-biblias/main/ylt.json.gz"
   }
 ]
